@@ -6,6 +6,9 @@
   <a href="https://api.example/api/redirect?link=https://ego.rscomeback.fr&source=github">
     <img src="http://api.example/api/button/glass?text=Portfolio&mount=aboutblank" alt="Portfolio">
   </a>
+  <a href="https://api.example/api/redirect?link=https://modrinth.com/user/RedSavant&source=github">
+    <img src="https://api.example/api/button/glass?text=Modrinth" alt="Modrinth">
+  </a>
 </p>
 
 <h5 align="center">A young developer passionate about software development and Cybersecurity</h5>
