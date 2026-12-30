@@ -30,3 +30,8 @@
 <img width="460" src="https://github-readme-streak-stats.herokuapp.com/?user=RedSavant&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
+<p>
+  <img align="left" src="https://skin-pose-dusky.vercel.app/skin?name=RedSavantMC&animations=sneak" width="60" alt="Meow">
+  <img align="right" src="https://skin-pose-dusky.vercel.app/skin?name=RedSavantMC&animations=idle" width="60" alt="Noot noot">
+</p>
+<br clear="both">
