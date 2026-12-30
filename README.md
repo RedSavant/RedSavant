@@ -9,6 +9,9 @@
   <a href="https://api.example/api/redirect?link=https://modrinth.com/user/RedSavant&source=github">
     <img src="https://api.example/api/button/glass?text=Modrinth" alt="Modrinth">
   </a>
+  <a href="https://api.example/api/redirect?link=https://discord.com/users/id&source=github">
+    <img src="https://api.example/api/button/glass?text=Discord" alt="Discord">
+  </a>
 </p>
 
 <h5 align="center">A young developer passionate about software development and Cybersecurity</h5>
