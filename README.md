@@ -3,14 +3,14 @@
   ✨Hey, I'm RS
 </h1>
 <p align="center">
-  <a href="https://api.example/api/redirect?link=https://ego.rscomeback.fr&source=github">
-    <img src="http://api.example/api/button/glass?text=Portfolio&mount=aboutblank" alt="Portfolio">
+  <a href="https://ego.rscomeback.fr/api/redirect?link=https://ego.rscomeback.fr&source=github">
+    <img src="https://ego.rscomeback.fr/api/button/glass?text=Portfolio&mount=aboutblank" alt="Portfolio">
   </a>
-  <a href="https://api.example/api/redirect?link=https://modrinth.com/user/RedSavant&source=github">
-    <img src="https://api.example/api/button/glass?text=Modrinth" alt="Modrinth">
+  <a href="https://ego.rscomeback.fr/api/redirect?link=https://modrinth.com/user/RedSavant&source=github">
+    <img src="https://ego.rscomeback.fr/api/button/glass?text=Modrinth" alt="Modrinth">
   </a>
-  <a href="https://api.example/api/redirect?link=https://discord.com/users/id&source=github">
-    <img src="https://api.example/api/button/glass?text=Discord" alt="Discord">
+  <a href="https://ego.rscomeback.fr/api/redirect?link=https://discord.com/users/1341467930436833333&source=github">
+    <img src="https://ego.rscomeback.fr/api/button/glass?text=Discord" alt="Discord">
   </a>
 </p>
 
@@ -23,7 +23,7 @@
 
 <div align="center">
 
-<a href="https://api.example/api/redirect?link=https://discord.com/users/1341467930436833333&source=github"><img width="460" src="https://api.example/api/discord/1341467930436833333?theme=tokyonight" alt="Discord" /></a>
+<a href="https://ego.rscomeback.fr/api/redirect?link=https://discord.com/users/1341467930436833333&source=github"><img width="460" src="https://ego.rscomeback.fr/api/discord/1341467930436833333?theme=tokyonight" alt="Discord" /></a>
 
 <a href="https://github.com/anuraghazra/github-readme-stats"><img width="460" src="https://stats.rscomeback.fr/api/top-langs/?username=RedSavant&layout=compact&theme=tokyonight&hide_border=true&card_width=460" alt="Top Langs" /></a>
 
