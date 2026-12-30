@@ -3,15 +3,9 @@
   ✨Hey, I'm RS
 </h1>
 <p align="center">
-  <a href="https://ego.rscomeback.fr/api/redirect?link=https://ego.rscomeback.fr&source=github">
-    <img src="https://ego.rscomeback.fr/api/button/glass?text=Portfolio&mount=aboutblank" alt="Portfolio">
-  </a>
-  <a href="https://ego.rscomeback.fr/api/redirect?link=https://modrinth.com/user/RedSavant&source=github">
-    <img src="https://ego.rscomeback.fr/api/button/glass?text=Modrinth" alt="Modrinth">
-  </a>
-  <a href="https://ego.rscomeback.fr/api/redirect?link=https://discord.com/users/1341467930436833333&source=github">
-    <img src="https://ego.rscomeback.fr/api/button/glass?text=Discord" alt="Discord">
-  </a>
+  <a href="https://ego.rscomeback.fr/api/redirect?link=https://ego.rscomeback.fr&source=github"><img src="https://ego.rscomeback.fr/api/button/glass?text=Portfolio&mount=aboutblank" alt="Portfolio"></a>
+  <a href="https://ego.rscomeback.fr/api/redirect?link=https://modrinth.com/user/RedSavant&source=github"><img src="https://ego.rscomeback.fr/api/button/glass?text=Modrinth" alt="Modrinth"></a>
+  <a href="https://ego.rscomeback.fr/api/redirect?link=https://discord.com/users/1341467930436833333&source=github"><img src="https://ego.rscomeback.fr/api/button/glass?text=Discord" alt="Discord"></a>
 </p>
 
 <h5 align="center">A young developer passionate about software development and Cybersecurity</h5>
