@@ -18,3 +18,15 @@
 <p align="center">
   <img src="github-banner.gif" width="70%" alt="Banner">
 </p>
+
+# Some stats..
+
+<div align="center">
+
+<a href="https://api.example/api/redirect?link=https://discord.com/users/1341467930436833333&source=github"><img width="460" src="https://api.example/api/discord/1341467930436833333?theme=tokyonight" alt="Discord" /></a>
+
+<a href="https://github.com/anuraghazra/github-readme-stats"><img width="460" src="https://stats.rscomeback.fr/api/top-langs/?username=RedSavant&layout=compact&theme=tokyonight&hide_border=true&card_width=460" alt="Top Langs" /></a>
+
+<img width="460" src="https://github-readme-streak-stats.herokuapp.com/?user=RedSavant&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+</div>
